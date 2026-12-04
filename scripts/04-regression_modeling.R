@@ -1,4 +1,5 @@
 library(tidyverse)
+library(estimatr)
 
 options(scipen = 999)
 
@@ -86,9 +87,7 @@ filtered_results <- filtered_results %>%
     in_state_coa_1000 = `In-State Cost of Attendance` / 1000,
     in_state_coa_non_tuition_1000 = `In-State COA - Tuition and Fees` / 1000,
     in_state_tuition_1000 = `Published In-State Tuition` / 1000,
-#    avg_grant_aid_0_30k_1000 = `Average grant/scholarship aid awarded-income $0-30k 2022-23` / 1000,
 #    pct_pell_1000 = `Percent of Students Awarded Pell Grants` / 1000,
-#    total_grant_aid_0_30k_1000 = `Total grant/scholarship aid awarded-income $0-30k 2022-23` / 1000,
     instruction_expenses_fte_1000 = `Instructional expenditures per full-time equivalent student` / 1000,
 #    grad_rate_4yr_1000 = `Graduation rate - 4 years (total)` / 1000,
 #    stu_fac_ratio_1000 = `Student-to-faculty ratio` / 1000,
@@ -391,7 +390,6 @@ for (i in seq_along(x_vars)) {
 # Net Price
 # Percent of Students Receiving Pell Grants
 # Instructional Expenses per FTE 
-# Graduation rate 
 # Student-faculty ratio 
 # Proportion of Faculty That Are Full-Time 
 # CDR 
@@ -399,6 +397,7 @@ for (i in seq_along(x_vars)) {
 # Average Amount of Institutional Grant Aid Awarded to Students
 # Percent of Students Awarded State/Local Grant Aid
 # Average Amount of State/Local Grant Aid Awarded to Students
+# Graduation rate - 4 years total
 # Graduation rate - 6 years total
 # Percent Degrees Awarded in Health Sciences
 # Percent Degrees Awarded in Business
